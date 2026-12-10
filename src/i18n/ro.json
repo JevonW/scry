@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Depanare fără fir",
+  "Looking for phones…": "Se caută telefoane…",
+  "No wireless debugging phones found.": "Nu s-a găsit niciun telefon cu depanare fără fir.",
+  "Turn on wireless debugging, then scan again.": "Activează depanarea fără fir și caută din nou.",
+  "Choose a phone": "Alege un telefon",
+  "Connecting to %1": "Se conectează la %1",
+  "Opened %1": "%1 a fost deschis",
+  "Could not connect to %1.": "Nu s-a putut conecta la %1.",
+  "adb is not installed.": "adb nu este instalat.",
+  "scrcpy is not installed.": "scrcpy nu este instalat.",
+  "Could not start scrcpy.": "scrcpy nu a putut fi pornit.",
+  "Could not read adb services.": "Serviciile adb nu au putut fi citite.",
+  "Scan again": "Caută din nou",
+  "Open": "Deschide",
+  "Help": "Ajutor",
+  "Shortcuts": "Comenzi rapide",
+  "Show or hide this help": "Arată sau ascunde acest ajutor",
+  "Quit": "Ieși",
+  "Open the selected phone": "Deschide telefonul selectat",
+  "Select the previous phone": "Selectează telefonul anterior",
+  "Select the next phone": "Selectează telefonul următor",
+  "Open a numbered phone": "Deschide un telefon numerotat",
+  "%n phones": {
+    "one": "%n telefon",
+    "few": "%n telefoane",
+    "other": "%n de telefoane"
+  }
+}

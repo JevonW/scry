@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "வயர்லெஸ் பிழைத்திருத்தம்",
+  "Looking for phones…": "தொலைபேசிகள் தேடப்படுகின்றன…",
+  "No wireless debugging phones found.": "வயர்லெஸ் பிழைத்திருத்தமுள்ள தொலைபேசிகள் இல்லை.",
+  "Turn on wireless debugging, then scan again.": "வயர்லெஸ் பிழைத்திருத்தத்தை இயக்கி மீண்டும் தேடுங்கள்.",
+  "Choose a phone": "ஒரு தொலைபேசியைத் தேர்ந்தெடுக்கவும்",
+  "Connecting to %1": "%1 உடன் இணைக்கிறது",
+  "Opened %1": "%1 திறக்கப்பட்டது",
+  "Could not connect to %1.": "%1 உடன் இணைக்க முடியவில்லை.",
+  "adb is not installed.": "adb நிறுவப்படவில்லை.",
+  "scrcpy is not installed.": "scrcpy நிறுவப்படவில்லை.",
+  "Could not start scrcpy.": "scrcpy-ஐத் தொடங்க முடியவில்லை.",
+  "Could not read adb services.": "adb சேவைகளைப் படிக்க முடியவில்லை.",
+  "Scan again": "மீண்டும் தேடு",
+  "Open": "திற",
+  "Help": "உதவி",
+  "Shortcuts": "குறுக்குவழிகள்",
+  "Show or hide this help": "இந்த உதவியைக் காட்டு அல்லது மறை",
+  "Quit": "வெளியேறு",
+  "Open the selected phone": "தேர்ந்தெடுத்த தொலைபேசியைத் திற",
+  "Select the previous phone": "முந்தைய தொலைபேசியைத் தேர்ந்தெடு",
+  "Select the next phone": "அடுத்த தொலைபேசியைத் தேர்ந்தெடு",
+  "Open a numbered phone": "எண் கொண்ட தொலைபேசியைத் திற",
+  "%n phones": {
+    "one": "%n தொலைபேசி",
+    "other": "%n தொலைபேசிகள்"
+  }
+}

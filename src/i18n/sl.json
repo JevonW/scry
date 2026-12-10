@@ -1,0 +1,30 @@
+{
+  "Wireless debugging": "Brezžično odpravljanje napak",
+  "Looking for phones…": "Iskanje telefonov…",
+  "No wireless debugging phones found.": "Noben telefon z brezžičnim odpravljanjem napak ni bil najden.",
+  "Turn on wireless debugging, then scan again.": "Vklopi brezžično odpravljanje napak in poišči znova.",
+  "Choose a phone": "Izberi telefon",
+  "Connecting to %1": "Povezovanje z %1",
+  "Opened %1": "%1 odprt",
+  "Could not connect to %1.": "Povezava z %1 ni uspela.",
+  "adb is not installed.": "adb ni nameščen.",
+  "scrcpy is not installed.": "scrcpy ni nameščen.",
+  "Could not start scrcpy.": "scrcpy ni bilo mogoče zagnati.",
+  "Could not read adb services.": "Storitev adb ni bilo mogoče prebrati.",
+  "Scan again": "Išči znova",
+  "Open": "Odpri",
+  "Help": "Pomoč",
+  "Shortcuts": "Bližnjice",
+  "Show or hide this help": "Pokaži ali skrij to pomoč",
+  "Quit": "Zapri",
+  "Open the selected phone": "Odpri izbrani telefon",
+  "Select the previous phone": "Izberi prejšnji telefon",
+  "Select the next phone": "Izberi naslednji telefon",
+  "Open a numbered phone": "Odpri oštevilčen telefon",
+  "%n phones": {
+    "one": "%n telefon",
+    "two": "%n telefona",
+    "few": "%n telefoni",
+    "other": "%n telefonov"
+  }
+}

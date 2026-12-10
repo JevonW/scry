@@ -1,0 +1,27 @@
+{
+  "Wireless debugging": "Penyahpepijatan wayarles",
+  "Looking for phones…": "Mencari telefon…",
+  "No wireless debugging phones found.": "Tiada telefon dengan penyahpepijatan wayarles ditemui.",
+  "Turn on wireless debugging, then scan again.": "Hidupkan penyahpepijatan wayarles, kemudian cari semula.",
+  "Choose a phone": "Pilih telefon",
+  "Connecting to %1": "Menyambung ke %1",
+  "Opened %1": "%1 dibuka",
+  "Could not connect to %1.": "Tidak dapat menyambung ke %1.",
+  "adb is not installed.": "adb tidak dipasang.",
+  "scrcpy is not installed.": "scrcpy tidak dipasang.",
+  "Could not start scrcpy.": "scrcpy tidak dapat dimulakan.",
+  "Could not read adb services.": "Perkhidmatan adb tidak dapat dibaca.",
+  "Scan again": "Cari semula",
+  "Open": "Buka",
+  "Help": "Bantuan",
+  "Shortcuts": "Pintasan",
+  "Show or hide this help": "Tunjuk atau sembunyikan bantuan ini",
+  "Quit": "Keluar",
+  "Open the selected phone": "Buka telefon yang dipilih",
+  "Select the previous phone": "Pilih telefon sebelumnya",
+  "Select the next phone": "Pilih telefon seterusnya",
+  "Open a numbered phone": "Buka telefon bernombor",
+  "%n phones": {
+    "other": "%n telefon"
+  }
+}

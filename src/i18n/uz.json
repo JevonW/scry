@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Simsiz nosozliklarni tuzatish",
+  "Looking for phones…": "Telefonlar qidirilmoqda…",
+  "No wireless debugging phones found.": "Simsiz nosozliklarni tuzatish yoqilgan telefon topilmadi.",
+  "Turn on wireless debugging, then scan again.": "Simsiz nosozliklarni tuzatishni yoqing va qayta qidiring.",
+  "Choose a phone": "Telefon tanlang",
+  "Connecting to %1": "%1 ga ulanmoqda",
+  "Opened %1": "%1 ochildi",
+  "Could not connect to %1.": "%1 ga ulanib boʻlmadi.",
+  "adb is not installed.": "adb oʻrnatilmagan.",
+  "scrcpy is not installed.": "scrcpy oʻrnatilmagan.",
+  "Could not start scrcpy.": "scrcpy ishga tushmadi.",
+  "Could not read adb services.": "adb xizmatlari oʻqilmadi.",
+  "Scan again": "Qayta qidirish",
+  "Open": "Ochish",
+  "Help": "Yordam",
+  "Shortcuts": "Tugmalar",
+  "Show or hide this help": "Bu yordamni koʻrsatish yoki yashirish",
+  "Quit": "Chiqish",
+  "Open the selected phone": "Tanlangan telefonni ochish",
+  "Select the previous phone": "Oldingi telefonni tanlash",
+  "Select the next phone": "Keyingi telefonni tanlash",
+  "Open a numbered phone": "Raqamlangan telefonni ochish",
+  "%n phones": {
+    "one": "%n ta telefon",
+    "other": "%n ta telefon"
+  }
+}

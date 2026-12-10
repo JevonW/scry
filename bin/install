@@ -1,0 +1,22 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+"$ROOT/bin/build"
+cd "$ROOT/pkgbuild"
+
+# A system install needs sudo for pacman -U. This session has no passwordless
+# sudo, so fall through and install the same files for the current user.
+# gtk-launch and the Omarchy menu both read ~/.local/share/applications.
+if sudo -n true 2>/dev/null; then
+  exec makepkg -fsi "$@"
+fi
+
+makepkg -f "$@"
+install -Dm755 "$ROOT/build/scry" "$HOME/.local/bin/scry"
+install -Dm644 "$ROOT/pkgbuild/scry.desktop" "$HOME/.local/share/applications/scry.desktop"
+install -Dm644 "$ROOT/pkgbuild/scry.svg" "$HOME/.local/share/icons/hicolor/scalable/apps/scry.svg"
+if command -v update-desktop-database >/dev/null 2>&1; then
+  update-desktop-database "$HOME/.local/share/applications" || true
+fi
+echo "Installed scry for this user. A system-wide package needs sudo."

@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Depuração sem fios",
+  "Looking for phones…": "A procurar telemóveis…",
+  "No wireless debugging phones found.": "Nenhum telemóvel com depuração sem fios foi encontrado.",
+  "Turn on wireless debugging, then scan again.": "Ative a depuração sem fios e procure novamente.",
+  "Choose a phone": "Escolha um telemóvel",
+  "Connecting to %1": "A ligar a %1",
+  "Opened %1": "%1 aberto",
+  "Could not connect to %1.": "Não foi possível ligar a %1.",
+  "adb is not installed.": "O adb não está instalado.",
+  "scrcpy is not installed.": "O scrcpy não está instalado.",
+  "Could not start scrcpy.": "Não foi possível iniciar o scrcpy.",
+  "Could not read adb services.": "Não foi possível ler os serviços adb.",
+  "Scan again": "Procurar novamente",
+  "Open": "Abrir",
+  "Help": "Ajuda",
+  "Shortcuts": "Atalhos",
+  "Show or hide this help": "Mostrar ou ocultar esta ajuda",
+  "Quit": "Sair",
+  "Open the selected phone": "Abrir o telemóvel selecionado",
+  "Select the previous phone": "Selecionar o telemóvel anterior",
+  "Select the next phone": "Selecionar o telemóvel seguinte",
+  "Open a numbered phone": "Abrir um telemóvel numerado",
+  "%n phones": {
+    "one": "%n telemóvel",
+    "many": "%n de telemóveis",
+    "other": "%n telemóveis"
+  }
+}

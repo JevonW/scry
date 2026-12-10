@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Ασύρματος εντοπισμός σφαλμάτων",
+  "Looking for phones…": "Αναζήτηση τηλεφώνων…",
+  "No wireless debugging phones found.": "Δεν βρέθηκαν τηλέφωνα με ασύρματο εντοπισμό σφαλμάτων.",
+  "Turn on wireless debugging, then scan again.": "Ενεργοποίησε τον ασύρματο εντοπισμό σφαλμάτων και αναζήτησε ξανά.",
+  "Choose a phone": "Επίλεξε τηλέφωνο",
+  "Connecting to %1": "Σύνδεση με %1",
+  "Opened %1": "Το %1 άνοιξε",
+  "Could not connect to %1.": "Αποτυχία σύνδεσης με %1.",
+  "adb is not installed.": "Το adb δεν είναι εγκατεστημένο.",
+  "scrcpy is not installed.": "Το scrcpy δεν είναι εγκατεστημένο.",
+  "Could not start scrcpy.": "Δεν ήταν δυνατή η εκκίνηση του scrcpy.",
+  "Could not read adb services.": "Δεν ήταν δυνατή η ανάγνωση των υπηρεσιών adb.",
+  "Scan again": "Αναζήτηση ξανά",
+  "Open": "Άνοιγμα",
+  "Help": "Βοήθεια",
+  "Shortcuts": "Συντομεύσεις",
+  "Show or hide this help": "Εμφάνιση ή απόκρυψη αυτής της βοήθειας",
+  "Quit": "Έξοδος",
+  "Open the selected phone": "Άνοιγμα του επιλεγμένου τηλεφώνου",
+  "Select the previous phone": "Επιλογή του προηγούμενου τηλεφώνου",
+  "Select the next phone": "Επιλογή του επόμενου τηλεφώνου",
+  "Open a numbered phone": "Άνοιγμα αριθμημένου τηλεφώνου",
+  "%n phones": {
+    "one": "%n τηλέφωνο",
+    "other": "%n τηλέφωνα"
+  }
+}

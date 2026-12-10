@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Безжично отстраняване на грешки",
+  "Looking for phones…": "Търсене на телефони…",
+  "No wireless debugging phones found.": "Няма намерени телефони с безжично отстраняване на грешки.",
+  "Turn on wireless debugging, then scan again.": "Включи безжичното отстраняване на грешки и потърси отново.",
+  "Choose a phone": "Избери телефон",
+  "Connecting to %1": "Свързване с %1",
+  "Opened %1": "%1 е отворен",
+  "Could not connect to %1.": "Неуспешно свързване с %1.",
+  "adb is not installed.": "adb не е инсталиран.",
+  "scrcpy is not installed.": "scrcpy не е инсталиран.",
+  "Could not start scrcpy.": "scrcpy не можа да бъде стартиран.",
+  "Could not read adb services.": "Услугите на adb не можаха да бъдат прочетени.",
+  "Scan again": "Търси отново",
+  "Open": "Отвори",
+  "Help": "Помощ",
+  "Shortcuts": "Клавишни комбинации",
+  "Show or hide this help": "Покажи или скрий тази помощ",
+  "Quit": "Изход",
+  "Open the selected phone": "Отвори избрания телефон",
+  "Select the previous phone": "Избери предишния телефон",
+  "Select the next phone": "Избери следващия телефон",
+  "Open a numbered phone": "Отвори номериран телефон",
+  "%n phones": {
+    "one": "%n телефон",
+    "other": "%n телефона"
+  }
+}

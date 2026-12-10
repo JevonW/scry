@@ -1,0 +1,31 @@
+{
+  "Wireless debugging": "Dífhabhtú gan sreang",
+  "Looking for phones…": "Ag lorg guthán…",
+  "No wireless debugging phones found.": "Níor aimsíodh aon ghuthán le dífhabhtú gan sreang.",
+  "Turn on wireless debugging, then scan again.": "Cas dífhabhtú gan sreang air agus déan cuardach arís.",
+  "Choose a phone": "Roghnaigh guthán",
+  "Connecting to %1": "Ag nascadh le %1",
+  "Opened %1": "Osclaíodh %1",
+  "Could not connect to %1.": "Níorbh fhéidir nascadh le %1.",
+  "adb is not installed.": "Níl adb suiteáilte.",
+  "scrcpy is not installed.": "Níl scrcpy suiteáilte.",
+  "Could not start scrcpy.": "Níorbh fhéidir scrcpy a thosú.",
+  "Could not read adb services.": "Níorbh fhéidir seirbhísí adb a léamh.",
+  "Scan again": "Cuardaigh arís",
+  "Open": "Oscail",
+  "Help": "Cabhair",
+  "Shortcuts": "Aicearraí",
+  "Show or hide this help": "Taispeáin nó folaigh an chabhair seo",
+  "Quit": "Scoir",
+  "Open the selected phone": "Oscail an guthán roghnaithe",
+  "Select the previous phone": "Roghnaigh an guthán roimhe seo",
+  "Select the next phone": "Roghnaigh an chéad ghuthán eile",
+  "Open a numbered phone": "Oscail guthán uimhrithe",
+  "%n phones": {
+    "one": "%n ghuthán",
+    "two": "%n ghuthán",
+    "few": "%n ghuthán",
+    "many": "%n nguthán",
+    "other": "%n guthán"
+  }
+}

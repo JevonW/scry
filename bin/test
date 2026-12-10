@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+mkdir -p "$ROOT/build/tests"
+cd "$ROOT/build/tests"
+
+qmake6 "$ROOT/tests/scry_tests.pro"
+make -j"$(nproc)"
+# Offscreen, with QML warnings on the terminal. The software renderer lets
+# grabWindow work without a display, which the chooser screenshot uses.
+QT_QPA_PLATFORM=offscreen QT_FORCE_STDERR_LOGGING=1 QT_QUICK_BACKEND=software ./scry_tests

@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Trådløs fejlfinding",
+  "Looking for phones…": "Leder efter telefoner…",
+  "No wireless debugging phones found.": "Ingen telefoner med trådløs fejlfinding blev fundet.",
+  "Turn on wireless debugging, then scan again.": "Slå trådløs fejlfinding til, og søg igen.",
+  "Choose a phone": "Vælg en telefon",
+  "Connecting to %1": "Opretter forbindelse til %1",
+  "Opened %1": "Åbnede %1",
+  "Could not connect to %1.": "Kunne ikke oprette forbindelse til %1.",
+  "adb is not installed.": "adb er ikke installeret.",
+  "scrcpy is not installed.": "scrcpy er ikke installeret.",
+  "Could not start scrcpy.": "Kunne ikke starte scrcpy.",
+  "Could not read adb services.": "Kunne ikke læse adb-tjenester.",
+  "Scan again": "Søg igen",
+  "Open": "Åbn",
+  "Help": "Hjælp",
+  "Shortcuts": "Genveje",
+  "Show or hide this help": "Vis eller skjul denne hjælp",
+  "Quit": "Afslut",
+  "Open the selected phone": "Åbn den valgte telefon",
+  "Select the previous phone": "Vælg den forrige telefon",
+  "Select the next phone": "Vælg den næste telefon",
+  "Open a numbered phone": "Åbn en nummereret telefon",
+  "%n phones": {
+    "one": "%n telefon",
+    "other": "%n telefoner"
+  }
+}

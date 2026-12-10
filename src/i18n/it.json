@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Debug wireless",
+  "Looking for phones…": "Ricerca dei telefoni…",
+  "No wireless debugging phones found.": "Nessun telefono con debug wireless trovato.",
+  "Turn on wireless debugging, then scan again.": "Attiva il debug wireless e cerca di nuovo.",
+  "Choose a phone": "Scegli un telefono",
+  "Connecting to %1": "Connessione a %1",
+  "Opened %1": "%1 aperto",
+  "Could not connect to %1.": "Impossibile connettersi a %1.",
+  "adb is not installed.": "adb non è installato.",
+  "scrcpy is not installed.": "scrcpy non è installato.",
+  "Could not start scrcpy.": "Impossibile avviare scrcpy.",
+  "Could not read adb services.": "Impossibile leggere i servizi adb.",
+  "Scan again": "Cerca di nuovo",
+  "Open": "Apri",
+  "Help": "Aiuto",
+  "Shortcuts": "Scorciatoie",
+  "Show or hide this help": "Mostra o nascondi questo aiuto",
+  "Quit": "Esci",
+  "Open the selected phone": "Apri il telefono selezionato",
+  "Select the previous phone": "Seleziona il telefono precedente",
+  "Select the next phone": "Seleziona il telefono successivo",
+  "Open a numbered phone": "Apri un telefono numerato",
+  "%n phones": {
+    "one": "%n telefono",
+    "many": "%n di telefoni",
+    "other": "%n telefoni"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Juhtmeta silumine",
+  "Looking for phones…": "Telefonide otsimine…",
+  "No wireless debugging phones found.": "Juhtmeta silumisega telefone ei leitud.",
+  "Turn on wireless debugging, then scan again.": "Lülita juhtmeta silumine sisse ja otsi uuesti.",
+  "Choose a phone": "Vali telefon",
+  "Connecting to %1": "Ühendamine seadmega %1",
+  "Opened %1": "%1 avati",
+  "Could not connect to %1.": "Seadmega %1 ei õnnestunud ühendust luua.",
+  "adb is not installed.": "adb pole paigaldatud.",
+  "scrcpy is not installed.": "scrcpy pole paigaldatud.",
+  "Could not start scrcpy.": "scrcpy käivitamine ebaõnnestus.",
+  "Could not read adb services.": "adb teenuseid ei õnnestunud lugeda.",
+  "Scan again": "Otsi uuesti",
+  "Open": "Ava",
+  "Help": "Abi",
+  "Shortcuts": "Otseteed",
+  "Show or hide this help": "Näita või peida see abi",
+  "Quit": "Sulge",
+  "Open the selected phone": "Ava valitud telefon",
+  "Select the previous phone": "Vali eelmine telefon",
+  "Select the next phone": "Vali järgmine telefon",
+  "Open a numbered phone": "Ava nummerdatud telefon",
+  "%n phones": {
+    "one": "%n telefon",
+    "other": "%n telefoni"
+  }
+}

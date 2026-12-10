@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Langaton virheenkorjaus",
+  "Looking for phones…": "Etsitään puhelimia…",
+  "No wireless debugging phones found.": "Langattoman virheenkorjauksen puhelimia ei löytynyt.",
+  "Turn on wireless debugging, then scan again.": "Ota langaton virheenkorjaus käyttöön ja etsi uudelleen.",
+  "Choose a phone": "Valitse puhelin",
+  "Connecting to %1": "Yhdistetään kohteeseen %1",
+  "Opened %1": "%1 avattiin",
+  "Could not connect to %1.": "Yhteys kohteeseen %1 epäonnistui.",
+  "adb is not installed.": "adb ei ole asennettu.",
+  "scrcpy is not installed.": "scrcpy ei ole asennettu.",
+  "Could not start scrcpy.": "scrcpy:tä ei voitu käynnistää.",
+  "Could not read adb services.": "adb-palveluja ei voitu lukea.",
+  "Scan again": "Etsi uudelleen",
+  "Open": "Avaa",
+  "Help": "Ohje",
+  "Shortcuts": "Pikanäppäimet",
+  "Show or hide this help": "Näytä tai piilota tämä ohje",
+  "Quit": "Lopeta",
+  "Open the selected phone": "Avaa valittu puhelin",
+  "Select the previous phone": "Valitse edellinen puhelin",
+  "Select the next phone": "Valitse seuraava puhelin",
+  "Open a numbered phone": "Avaa numeroitu puhelin",
+  "%n phones": {
+    "one": "%n puhelin",
+    "other": "%n puhelinta"
+  }
+}

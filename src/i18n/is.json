@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Þráðlaus villuleit",
+  "Looking for phones…": "Leita að símunum…",
+  "No wireless debugging phones found.": "Engir símar með þráðlausa villuleit fundust.",
+  "Turn on wireless debugging, then scan again.": "Kveiktu á þráðlausri villuleit og leitaðu aftur.",
+  "Choose a phone": "Veldu síma",
+  "Connecting to %1": "Tengist við %1",
+  "Opened %1": "Opnaði %1",
+  "Could not connect to %1.": "Gat ekki tengst við %1.",
+  "adb is not installed.": "adb er ekki uppsett.",
+  "scrcpy is not installed.": "scrcpy er ekki uppsett.",
+  "Could not start scrcpy.": "Gat ekki ræst scrcpy.",
+  "Could not read adb services.": "Gat ekki lesið adb-þjónustur.",
+  "Scan again": "Leita aftur",
+  "Open": "Opna",
+  "Help": "Hjálp",
+  "Shortcuts": "Flýtilyklar",
+  "Show or hide this help": "Sýna eða fela þessa hjálp",
+  "Quit": "Hætta",
+  "Open the selected phone": "Opna valinn síma",
+  "Select the previous phone": "Velja fyrri símann",
+  "Select the next phone": "Velja næsta síma",
+  "Open a numbered phone": "Opna númeraðan síma",
+  "%n phones": {
+    "one": "%n sími",
+    "other": "%n símar"
+  }
+}

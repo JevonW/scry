@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Wireless na pag-debug",
+  "Looking for phones…": "Naghahanap ng mga telepono…",
+  "No wireless debugging phones found.": "Walang nakitang teleponong may wireless na pag-debug.",
+  "Turn on wireless debugging, then scan again.": "I-on ang wireless na pag-debug, tapos maghanap muli.",
+  "Choose a phone": "Pumili ng telepono",
+  "Connecting to %1": "Kumokonekta sa %1",
+  "Opened %1": "Nabuksan ang %1",
+  "Could not connect to %1.": "Hindi makakonekta sa %1.",
+  "adb is not installed.": "Hindi naka-install ang adb.",
+  "scrcpy is not installed.": "Hindi naka-install ang scrcpy.",
+  "Could not start scrcpy.": "Hindi masimulan ang scrcpy.",
+  "Could not read adb services.": "Hindi mabasa ang mga serbisyo ng adb.",
+  "Scan again": "Maghanap muli",
+  "Open": "Buksan",
+  "Help": "Tulong",
+  "Shortcuts": "Mga shortcut",
+  "Show or hide this help": "Ipakita o itago ang tulong na ito",
+  "Quit": "Umalis",
+  "Open the selected phone": "Buksan ang napiling telepono",
+  "Select the previous phone": "Piliin ang nakaraang telepono",
+  "Select the next phone": "Piliin ang susunod na telepono",
+  "Open a numbered phone": "Buksan ang isang may numerong telepono",
+  "%n phones": {
+    "one": "%n telepono",
+    "other": "%n telepono"
+  }
+}

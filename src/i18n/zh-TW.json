@@ -1,0 +1,27 @@
+{
+  "Wireless debugging": "無線偵錯",
+  "Looking for phones…": "正在尋找手機…",
+  "No wireless debugging phones found.": "找不到已開啟無線偵錯的手機。",
+  "Turn on wireless debugging, then scan again.": "開啟無線偵錯，然後再找一次。",
+  "Choose a phone": "選擇一支手機",
+  "Connecting to %1": "正在連線到 %1",
+  "Opened %1": "已開啟 %1",
+  "Could not connect to %1.": "無法連線到 %1。",
+  "adb is not installed.": "尚未安裝 adb。",
+  "scrcpy is not installed.": "尚未安裝 scrcpy。",
+  "Could not start scrcpy.": "無法啟動 scrcpy。",
+  "Could not read adb services.": "無法讀取 adb 服務。",
+  "Scan again": "重新尋找",
+  "Open": "開啟",
+  "Help": "說明",
+  "Shortcuts": "快速鍵",
+  "Show or hide this help": "顯示或隱藏這份說明",
+  "Quit": "結束",
+  "Open the selected phone": "開啟選取的手機",
+  "Select the previous phone": "選擇上一支手機",
+  "Select the next phone": "選擇下一支手機",
+  "Open a numbered phone": "依編號開啟手機",
+  "%n phones": {
+    "other": "%n 支手機"
+  }
+}

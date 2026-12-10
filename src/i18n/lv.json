@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Bezvadu atkļūdošana",
+  "Looking for phones…": "Meklē tālruņus…",
+  "No wireless debugging phones found.": "Netika atrasts neviens tālrunis ar bezvadu atkļūdošanu.",
+  "Turn on wireless debugging, then scan again.": "Ieslēdz bezvadu atkļūdošanu un meklē vēlreiz.",
+  "Choose a phone": "Izvēlies tālruni",
+  "Connecting to %1": "Savienojas ar %1",
+  "Opened %1": "Atvēra %1",
+  "Could not connect to %1.": "Neizdevās savienoties ar %1.",
+  "adb is not installed.": "adb nav instalēts.",
+  "scrcpy is not installed.": "scrcpy nav instalēts.",
+  "Could not start scrcpy.": "Neizdevās palaist scrcpy.",
+  "Could not read adb services.": "Neizdevās nolasīt adb pakalpojumus.",
+  "Scan again": "Meklēt vēlreiz",
+  "Open": "Atvērt",
+  "Help": "Palīdzība",
+  "Shortcuts": "Īsinājumtaustiņi",
+  "Show or hide this help": "Rādīt vai slēpt šo palīdzību",
+  "Quit": "Iziet",
+  "Open the selected phone": "Atvērt izvēlēto tālruni",
+  "Select the previous phone": "Izvēlēties iepriekšējo tālruni",
+  "Select the next phone": "Izvēlēties nākamo tālruni",
+  "Open a numbered phone": "Atvērt numurētu tālruni",
+  "%n phones": {
+    "zero": "%n tālruņu",
+    "one": "%n tālrunis",
+    "other": "%n tālruņi"
+  }
+}

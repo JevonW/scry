@@ -1,0 +1,27 @@
+{
+  "Wireless debugging": "การดีบักไร้สาย",
+  "Looking for phones…": "กำลังมองหาโทรศัพท์…",
+  "No wireless debugging phones found.": "ไม่พบโทรศัพท์ที่เปิดการดีบักไร้สาย",
+  "Turn on wireless debugging, then scan again.": "เปิดการดีบักไร้สาย แล้วค้นหาอีกครั้ง",
+  "Choose a phone": "เลือกโทรศัพท์",
+  "Connecting to %1": "กำลังเชื่อมต่อกับ %1",
+  "Opened %1": "เปิด %1 แล้ว",
+  "Could not connect to %1.": "เชื่อมต่อกับ %1 ไม่ได้",
+  "adb is not installed.": "ไม่ได้ติดตั้ง adb",
+  "scrcpy is not installed.": "ไม่ได้ติดตั้ง scrcpy",
+  "Could not start scrcpy.": "เริ่ม scrcpy ไม่ได้",
+  "Could not read adb services.": "อ่านบริการ adb ไม่ได้",
+  "Scan again": "ค้นหาอีกครั้ง",
+  "Open": "เปิด",
+  "Help": "วิธีใช้",
+  "Shortcuts": "แป้นลัด",
+  "Show or hide this help": "แสดงหรือซ่อนวิธีใช้นี้",
+  "Quit": "ออก",
+  "Open the selected phone": "เปิดโทรศัพท์ที่เลือก",
+  "Select the previous phone": "เลือกโทรศัพท์ก่อนหน้า",
+  "Select the next phone": "เลือกโทรศัพท์ถัดไป",
+  "Open a numbered phone": "เปิดโทรศัพท์ตามหมายเลข",
+  "%n phones": {
+    "other": "%n เครื่อง"
+  }
+}

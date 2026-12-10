@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Kablosuz hata ayıklama",
+  "Looking for phones…": "Telefonlar aranıyor…",
+  "No wireless debugging phones found.": "Kablosuz hata ayıklaması açık telefon bulunamadı.",
+  "Turn on wireless debugging, then scan again.": "Kablosuz hata ayıklamayı açıp yeniden ara.",
+  "Choose a phone": "Bir telefon seç",
+  "Connecting to %1": "%1 ile bağlantı kuruluyor",
+  "Opened %1": "%1 açıldı",
+  "Could not connect to %1.": "%1 ile bağlantı kurulamadı.",
+  "adb is not installed.": "adb yüklü değil.",
+  "scrcpy is not installed.": "scrcpy yüklü değil.",
+  "Could not start scrcpy.": "scrcpy başlatılamadı.",
+  "Could not read adb services.": "adb hizmetleri okunamadı.",
+  "Scan again": "Yeniden ara",
+  "Open": "Aç",
+  "Help": "Yardım",
+  "Shortcuts": "Kısayollar",
+  "Show or hide this help": "Bu yardımı göster veya gizle",
+  "Quit": "Çık",
+  "Open the selected phone": "Seçili telefonu aç",
+  "Select the previous phone": "Önceki telefonu seç",
+  "Select the next phone": "Sonraki telefonu seç",
+  "Open a numbered phone": "Numaralı bir telefonu aç",
+  "%n phones": {
+    "one": "%n telefon",
+    "other": "%n telefon"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "රැහැන් රහිත දෝෂ නිවැරදි කිරීම",
+  "Looking for phones…": "දුරකථන සොයමින්…",
+  "No wireless debugging phones found.": "රැහැන් රහිත දෝෂ නිවැරදි කිරීමේ දුරකථන හමු නොවීය.",
+  "Turn on wireless debugging, then scan again.": "රැහැන් රහිත දෝෂ නිවැරදි කිරීම ක්‍රියාත්මක කර නැවත සොයන්න.",
+  "Choose a phone": "දුරකථනයක් තෝරන්න",
+  "Connecting to %1": "%1 වෙත සම්බන්ධ වෙමින්",
+  "Opened %1": "%1 විවෘත කළා",
+  "Could not connect to %1.": "%1 වෙත සම්බන්ධ විය නොහැක.",
+  "adb is not installed.": "adb ස්ථාපනය කර නැත.",
+  "scrcpy is not installed.": "scrcpy ස්ථාපනය කර නැත.",
+  "Could not start scrcpy.": "scrcpy ආරම්භ කළ නොහැක.",
+  "Could not read adb services.": "adb සේවා කියවිය නොහැක.",
+  "Scan again": "නැවත සොයන්න",
+  "Open": "විවෘත කරන්න",
+  "Help": "උදව්",
+  "Shortcuts": "කෙටිමං",
+  "Show or hide this help": "මෙම උදව්ව පෙන්වන්න හෝ සඟවන්න",
+  "Quit": "ඉවත් වන්න",
+  "Open the selected phone": "තෝරාගත් දුරකථනය විවෘත කරන්න",
+  "Select the previous phone": "පෙර දුරකථනය තෝරන්න",
+  "Select the next phone": "ඊළඟ දුරකථනය තෝරන්න",
+  "Open a numbered phone": "අංකගත දුරකථනයක් විවෘත කරන්න",
+  "%n phones": {
+    "one": "දුරකථන %n",
+    "other": "දුරකථන %n"
+  }
+}

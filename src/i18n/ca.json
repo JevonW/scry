@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Depuració sense fil",
+  "Looking for phones…": "S’estan cercant telèfons…",
+  "No wireless debugging phones found.": "No s’ha trobat cap telèfon amb depuració sense fil.",
+  "Turn on wireless debugging, then scan again.": "Activa la depuració sense fil i torna a cercar.",
+  "Choose a phone": "Tria un telèfon",
+  "Connecting to %1": "S’està connectant a %1",
+  "Opened %1": "S’ha obert %1",
+  "Could not connect to %1.": "No s’ha pogut connectar a %1.",
+  "adb is not installed.": "L’adb no està instal·lat.",
+  "scrcpy is not installed.": "L’scrcpy no està instal·lat.",
+  "Could not start scrcpy.": "No s’ha pogut iniciar l’scrcpy.",
+  "Could not read adb services.": "No s’han pogut llegir els serveis d’adb.",
+  "Scan again": "Cerca de nou",
+  "Open": "Obre",
+  "Help": "Ajuda",
+  "Shortcuts": "Dreceres",
+  "Show or hide this help": "Mostra o amaga aquesta ajuda",
+  "Quit": "Surt",
+  "Open the selected phone": "Obre el telèfon seleccionat",
+  "Select the previous phone": "Selecciona el telèfon anterior",
+  "Select the next phone": "Selecciona el telèfon següent",
+  "Open a numbered phone": "Obre un telèfon numerat",
+  "%n phones": {
+    "one": "%n telèfon",
+    "many": "%n de telèfons",
+    "other": "%n telèfons"
+  }
+}

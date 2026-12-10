@@ -1,0 +1,30 @@
+{
+  "Wireless debugging": "Беспроводная отладка",
+  "Looking for phones…": "Поиск телефонов…",
+  "No wireless debugging phones found.": "Телефоны с беспроводной отладкой не найдены.",
+  "Turn on wireless debugging, then scan again.": "Включите беспроводную отладку и повторите поиск.",
+  "Choose a phone": "Выберите телефон",
+  "Connecting to %1": "Подключение к %1",
+  "Opened %1": "%1 открыт",
+  "Could not connect to %1.": "Не удалось подключиться к %1.",
+  "adb is not installed.": "adb не установлен.",
+  "scrcpy is not installed.": "scrcpy не установлен.",
+  "Could not start scrcpy.": "Не удалось запустить scrcpy.",
+  "Could not read adb services.": "Не удалось прочитать службы adb.",
+  "Scan again": "Искать снова",
+  "Open": "Открыть",
+  "Help": "Справка",
+  "Shortcuts": "Сочетания клавиш",
+  "Show or hide this help": "Показать или скрыть эту справку",
+  "Quit": "Выйти",
+  "Open the selected phone": "Открыть выбранный телефон",
+  "Select the previous phone": "Выбрать предыдущий телефон",
+  "Select the next phone": "Выбрать следующий телефон",
+  "Open a numbered phone": "Открыть телефон по номеру",
+  "%n phones": {
+    "one": "%n телефон",
+    "few": "%n телефона",
+    "many": "%n телефонов",
+    "other": "%n телефона"
+  }
+}

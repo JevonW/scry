@@ -1,0 +1,30 @@
+{
+  "Wireless debugging": "Бездротове налагодження",
+  "Looking for phones…": "Пошук телефонів…",
+  "No wireless debugging phones found.": "Телефонів із бездротовим налагодженням не знайдено.",
+  "Turn on wireless debugging, then scan again.": "Увімкніть бездротове налагодження і пошукайте знову.",
+  "Choose a phone": "Виберіть телефон",
+  "Connecting to %1": "Підключення до %1",
+  "Opened %1": "%1 відкрито",
+  "Could not connect to %1.": "Не вдалося підключитися до %1.",
+  "adb is not installed.": "adb не встановлено.",
+  "scrcpy is not installed.": "scrcpy не встановлено.",
+  "Could not start scrcpy.": "Не вдалося запустити scrcpy.",
+  "Could not read adb services.": "Не вдалося прочитати служби adb.",
+  "Scan again": "Шукати знову",
+  "Open": "Відкрити",
+  "Help": "Довідка",
+  "Shortcuts": "Комбінації клавіш",
+  "Show or hide this help": "Показати або сховати цю довідку",
+  "Quit": "Вийти",
+  "Open the selected phone": "Відкрити вибраний телефон",
+  "Select the previous phone": "Вибрати попередній телефон",
+  "Select the next phone": "Вибрати наступний телефон",
+  "Open a numbered phone": "Відкрити телефон за номером",
+  "%n phones": {
+    "one": "%n телефон",
+    "few": "%n телефони",
+    "many": "%n телефонів",
+    "other": "%n телефона"
+  }
+}

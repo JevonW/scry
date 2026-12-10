@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Бежично отклањање грешака",
+  "Looking for phones…": "Тражење телефона…",
+  "No wireless debugging phones found.": "Није пронађен ниједан телефон са бежичним отклањањем грешака.",
+  "Turn on wireless debugging, then scan again.": "Укључи бежично отклањање грешака и потражи поново.",
+  "Choose a phone": "Изабери телефон",
+  "Connecting to %1": "Повезивање са %1",
+  "Opened %1": "%1 је отворен",
+  "Could not connect to %1.": "Повезивање са %1 није успело.",
+  "adb is not installed.": "adb није инсталиран.",
+  "scrcpy is not installed.": "scrcpy није инсталиран.",
+  "Could not start scrcpy.": "scrcpy није могуће покренути.",
+  "Could not read adb services.": "adb услуге није могуће прочитати.",
+  "Scan again": "Потражи поново",
+  "Open": "Отвори",
+  "Help": "Помоћ",
+  "Shortcuts": "Пречице",
+  "Show or hide this help": "Прикажи или сакриј ову помоћ",
+  "Quit": "Изађи",
+  "Open the selected phone": "Отвори изабрани телефон",
+  "Select the previous phone": "Изабери претходни телефон",
+  "Select the next phone": "Изабери следећи телефон",
+  "Open a numbered phone": "Отвори нумерисани телефон",
+  "%n phones": {
+    "one": "%n телефон",
+    "few": "%n телефона",
+    "other": "%n телефона"
+  }
+}

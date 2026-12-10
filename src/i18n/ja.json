@@ -1,0 +1,27 @@
+{
+  "Wireless debugging": "ワイヤレスデバッグ",
+  "Looking for phones…": "スマートフォンを探しています…",
+  "No wireless debugging phones found.": "ワイヤレスデバッグ中のスマートフォンが見つかりません。",
+  "Turn on wireless debugging, then scan again.": "ワイヤレスデバッグをオンにして、もう一度探してください。",
+  "Choose a phone": "スマートフォンを選んでください",
+  "Connecting to %1": "%1 に接続しています",
+  "Opened %1": "%1 を開きました",
+  "Could not connect to %1.": "%1 に接続できませんでした。",
+  "adb is not installed.": "adb がインストールされていません。",
+  "scrcpy is not installed.": "scrcpy がインストールされていません。",
+  "Could not start scrcpy.": "scrcpy を起動できませんでした。",
+  "Could not read adb services.": "adb のサービスを読み取れませんでした。",
+  "Scan again": "もう一度探す",
+  "Open": "開く",
+  "Help": "ヘルプ",
+  "Shortcuts": "ショートカット",
+  "Show or hide this help": "このヘルプを表示または隠す",
+  "Quit": "終了",
+  "Open the selected phone": "選択したスマートフォンを開く",
+  "Select the previous phone": "前のスマートフォンを選ぶ",
+  "Select the next phone": "次のスマートフォンを選ぶ",
+  "Open a numbered phone": "番号のスマートフォンを開く",
+  "%n phones": {
+    "other": "%n台"
+  }
+}

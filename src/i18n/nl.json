@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Draadloos debuggen",
+  "Looking for phones…": "Zoekt naar telefoons…",
+  "No wireless debugging phones found.": "Geen telefoons met draadloos debuggen gevonden.",
+  "Turn on wireless debugging, then scan again.": "Zet draadloos debuggen aan en zoek opnieuw.",
+  "Choose a phone": "Kies een telefoon",
+  "Connecting to %1": "Verbinden met %1",
+  "Opened %1": "%1 geopend",
+  "Could not connect to %1.": "Kon niet verbinden met %1.",
+  "adb is not installed.": "adb is niet geïnstalleerd.",
+  "scrcpy is not installed.": "scrcpy is niet geïnstalleerd.",
+  "Could not start scrcpy.": "Kon scrcpy niet starten.",
+  "Could not read adb services.": "Kon adb-services niet lezen.",
+  "Scan again": "Opnieuw zoeken",
+  "Open": "Openen",
+  "Help": "Help",
+  "Shortcuts": "Sneltoetsen",
+  "Show or hide this help": "Deze hulp tonen of verbergen",
+  "Quit": "Afsluiten",
+  "Open the selected phone": "De gekozen telefoon openen",
+  "Select the previous phone": "Vorige telefoon kiezen",
+  "Select the next phone": "Volgende telefoon kiezen",
+  "Open a numbered phone": "Een genummerde telefoon openen",
+  "%n phones": {
+    "one": "%n telefoon",
+    "other": "%n telefoons"
+  }
+}

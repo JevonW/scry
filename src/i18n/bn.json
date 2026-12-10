@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "ওয়্যারলেস ডিবাগিং",
+  "Looking for phones…": "ফোন খোঁজা হচ্ছে…",
+  "No wireless debugging phones found.": "ওয়্যারলেস ডিবাগিং চালু থাকা কোনো ফোন পাওয়া যায়নি।",
+  "Turn on wireless debugging, then scan again.": "ওয়্যারলেস ডিবাগিং চালু করে আবার খুঁজুন।",
+  "Choose a phone": "একটি ফোন বেছে নিন",
+  "Connecting to %1": "%1-এর সাথে সংযোগ হচ্ছে",
+  "Opened %1": "%1 খোলা হয়েছে",
+  "Could not connect to %1.": "%1-এর সাথে সংযোগ করা যায়নি।",
+  "adb is not installed.": "adb ইনস্টল করা নেই।",
+  "scrcpy is not installed.": "scrcpy ইনস্টল করা নেই।",
+  "Could not start scrcpy.": "scrcpy চালু করা যায়নি।",
+  "Could not read adb services.": "adb পরিষেবা পড়া যায়নি।",
+  "Scan again": "আবার খুঁজুন",
+  "Open": "খুলুন",
+  "Help": "সাহায্য",
+  "Shortcuts": "শর্টকাট",
+  "Show or hide this help": "এই সাহায্য দেখান বা লুকান",
+  "Quit": "বন্ধ করুন",
+  "Open the selected phone": "নির্বাচিত ফোন খুলুন",
+  "Select the previous phone": "আগের ফোন বেছে নিন",
+  "Select the next phone": "পরের ফোন বেছে নিন",
+  "Open a numbered phone": "নম্বর দেওয়া ফোন খুলুন",
+  "%n phones": {
+    "one": "%nটি ফোন",
+    "other": "%nটি ফোন"
+  }
+}

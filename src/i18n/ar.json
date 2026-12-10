@@ -1,0 +1,32 @@
+{
+  "Wireless debugging": "تصحيح الأخطاء اللاسلكي",
+  "Looking for phones…": "جارٍ البحث عن هواتف…",
+  "No wireless debugging phones found.": "لم يُعثر على هواتف بتصحيح أخطاء لاسلكي.",
+  "Turn on wireless debugging, then scan again.": "فعّل تصحيح الأخطاء اللاسلكي ثم ابحث مجددًا.",
+  "Choose a phone": "اختر هاتفًا",
+  "Connecting to %1": "جارٍ الاتصال بـ %1",
+  "Opened %1": "تم فتح %1",
+  "Could not connect to %1.": "تعذر الاتصال بـ %1.",
+  "adb is not installed.": "adb غير مثبّت.",
+  "scrcpy is not installed.": "scrcpy غير مثبّت.",
+  "Could not start scrcpy.": "تعذر تشغيل scrcpy.",
+  "Could not read adb services.": "تعذرت قراءة خدمات adb.",
+  "Scan again": "ابحث مجددًا",
+  "Open": "فتح",
+  "Help": "مساعدة",
+  "Shortcuts": "الاختصارات",
+  "Show or hide this help": "إظهار هذه المساعدة أو إخفاؤها",
+  "Quit": "إنهاء",
+  "Open the selected phone": "فتح الهاتف المحدد",
+  "Select the previous phone": "تحديد الهاتف السابق",
+  "Select the next phone": "تحديد الهاتف التالي",
+  "Open a numbered phone": "فتح هاتف مرقّم",
+  "%n phones": {
+    "zero": "%n هاتف",
+    "one": "هاتف واحد",
+    "two": "هاتفان",
+    "few": "%n هواتف",
+    "many": "%n هاتفًا",
+    "other": "%n هاتف"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Vezeték nélküli hibakeresés",
+  "Looking for phones…": "Telefonok keresése…",
+  "No wireless debugging phones found.": "Nem található telefon vezeték nélküli hibakereséssel.",
+  "Turn on wireless debugging, then scan again.": "Kapcsold be a vezeték nélküli hibakeresést, majd keress újra.",
+  "Choose a phone": "Válassz telefont",
+  "Connecting to %1": "Csatlakozás ehhez: %1",
+  "Opened %1": "%1 megnyitva",
+  "Could not connect to %1.": "Nem sikerült csatlakozni ehhez: %1.",
+  "adb is not installed.": "Az adb nincs telepítve.",
+  "scrcpy is not installed.": "A scrcpy nincs telepítve.",
+  "Could not start scrcpy.": "A scrcpy nem indítható.",
+  "Could not read adb services.": "Az adb szolgáltatások nem olvashatók.",
+  "Scan again": "Keresés újra",
+  "Open": "Megnyitás",
+  "Help": "Súgó",
+  "Shortcuts": "Gyorsbillentyűk",
+  "Show or hide this help": "A súgó megjelenítése vagy elrejtése",
+  "Quit": "Kilépés",
+  "Open the selected phone": "A kiválasztott telefon megnyitása",
+  "Select the previous phone": "Az előző telefon kiválasztása",
+  "Select the next phone": "A következő telefon kiválasztása",
+  "Open a numbered phone": "Egy számozott telefon megnyitása",
+  "%n phones": {
+    "one": "%n telefon",
+    "other": "%n telefon"
+  }
+}

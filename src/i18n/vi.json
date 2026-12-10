@@ -1,0 +1,27 @@
+{
+  "Wireless debugging": "Gỡ lỗi không dây",
+  "Looking for phones…": "Đang tìm điện thoại…",
+  "No wireless debugging phones found.": "Không tìm thấy điện thoại nào bật gỡ lỗi không dây.",
+  "Turn on wireless debugging, then scan again.": "Bật gỡ lỗi không dây rồi tìm lại.",
+  "Choose a phone": "Chọn một điện thoại",
+  "Connecting to %1": "Đang kết nối với %1",
+  "Opened %1": "Đã mở %1",
+  "Could not connect to %1.": "Không kết nối được với %1.",
+  "adb is not installed.": "adb chưa được cài.",
+  "scrcpy is not installed.": "scrcpy chưa được cài.",
+  "Could not start scrcpy.": "Không khởi động được scrcpy.",
+  "Could not read adb services.": "Không đọc được dịch vụ adb.",
+  "Scan again": "Tìm lại",
+  "Open": "Mở",
+  "Help": "Trợ giúp",
+  "Shortcuts": "Phím tắt",
+  "Show or hide this help": "Hiện hoặc ẩn trợ giúp này",
+  "Quit": "Thoát",
+  "Open the selected phone": "Mở điện thoại đã chọn",
+  "Select the previous phone": "Chọn điện thoại trước",
+  "Select the next phone": "Chọn điện thoại sau",
+  "Open a numbered phone": "Mở điện thoại theo số",
+  "%n phones": {
+    "other": "%n điện thoại"
+  }
+}

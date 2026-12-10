@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Trådlös felsökning",
+  "Looking for phones…": "Letar efter telefoner…",
+  "No wireless debugging phones found.": "Inga telefoner med trådlös felsökning hittades.",
+  "Turn on wireless debugging, then scan again.": "Slå på trådlös felsökning och sök igen.",
+  "Choose a phone": "Välj en telefon",
+  "Connecting to %1": "Ansluter till %1",
+  "Opened %1": "Öppnade %1",
+  "Could not connect to %1.": "Det gick inte att ansluta till %1.",
+  "adb is not installed.": "adb är inte installerat.",
+  "scrcpy is not installed.": "scrcpy är inte installerat.",
+  "Could not start scrcpy.": "Det gick inte att starta scrcpy.",
+  "Could not read adb services.": "Det gick inte att läsa adb-tjänster.",
+  "Scan again": "Sök igen",
+  "Open": "Öppna",
+  "Help": "Hjälp",
+  "Shortcuts": "Genvägar",
+  "Show or hide this help": "Visa eller dölj den här hjälpen",
+  "Quit": "Avsluta",
+  "Open the selected phone": "Öppna den valda telefonen",
+  "Select the previous phone": "Välj föregående telefon",
+  "Select the next phone": "Välj nästa telefon",
+  "Open a numbered phone": "Öppna en numrerad telefon",
+  "%n phones": {
+    "one": "%n telefon",
+    "other": "%n telefoner"
+  }
+}

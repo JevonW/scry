@@ -1,0 +1,27 @@
+{
+  "Wireless debugging": "무선 디버깅",
+  "Looking for phones…": "휴대전화 찾는 중…",
+  "No wireless debugging phones found.": "무선 디버깅 중인 휴대전화가 없습니다.",
+  "Turn on wireless debugging, then scan again.": "무선 디버깅을 켠 다음 다시 찾으세요.",
+  "Choose a phone": "휴대전화를 선택하세요",
+  "Connecting to %1": "%1에 연결하는 중",
+  "Opened %1": "%1을(를) 열었습니다",
+  "Could not connect to %1.": "%1에 연결하지 못했습니다.",
+  "adb is not installed.": "adb가 설치되어 있지 않습니다.",
+  "scrcpy is not installed.": "scrcpy가 설치되어 있지 않습니다.",
+  "Could not start scrcpy.": "scrcpy를 시작하지 못했습니다.",
+  "Could not read adb services.": "adb 서비스를 읽지 못했습니다.",
+  "Scan again": "다시 찾기",
+  "Open": "열기",
+  "Help": "도움말",
+  "Shortcuts": "단축키",
+  "Show or hide this help": "이 도움말 보이기 또는 숨기기",
+  "Quit": "끝내기",
+  "Open the selected phone": "선택한 휴대전화 열기",
+  "Select the previous phone": "이전 휴대전화 선택",
+  "Select the next phone": "다음 휴대전화 선택",
+  "Open a numbered phone": "번호로 휴대전화 열기",
+  "%n phones": {
+    "other": "%n대"
+  }
+}

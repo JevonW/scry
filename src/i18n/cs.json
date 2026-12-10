@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Bezdrátové ladění",
+  "Looking for phones…": "Hledání telefonů…",
+  "No wireless debugging phones found.": "Nenalezeny žádné telefony s bezdrátovým laděním.",
+  "Turn on wireless debugging, then scan again.": "Zapni bezdrátové ladění a hledej znovu.",
+  "Choose a phone": "Vyber telefon",
+  "Connecting to %1": "Připojování k %1",
+  "Opened %1": "%1 otevřen",
+  "Could not connect to %1.": "Nepodařilo se připojit k %1.",
+  "adb is not installed.": "adb není nainstalován.",
+  "scrcpy is not installed.": "scrcpy není nainstalován.",
+  "Could not start scrcpy.": "scrcpy se nepodařilo spustit.",
+  "Could not read adb services.": "Služby adb se nepodařilo přečíst.",
+  "Scan again": "Hledat znovu",
+  "Open": "Otevřít",
+  "Help": "Nápověda",
+  "Shortcuts": "Zkratky",
+  "Show or hide this help": "Zobrazit nebo skrýt tuto nápovědu",
+  "Quit": "Ukončit",
+  "Open the selected phone": "Otevřít vybraný telefon",
+  "Select the previous phone": "Vybrat předchozí telefon",
+  "Select the next phone": "Vybrat další telefon",
+  "Open a numbered phone": "Otevřít číslovaný telefon",
+  "%n phones": {
+    "one": "%n telefon",
+    "few": "%n telefony",
+    "other": "%n telefonů"
+  }
+}

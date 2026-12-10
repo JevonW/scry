@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "वायरलेस डीबगिंग",
+  "Looking for phones…": "फ़ोन खोजे जा रहे हैं…",
+  "No wireless debugging phones found.": "वायरलेस डीबगिंग वाला कोई फ़ोन नहीं मिला।",
+  "Turn on wireless debugging, then scan again.": "वायरलेस डीबगिंग चालू करें और फिर से खोजें।",
+  "Choose a phone": "एक फ़ोन चुनें",
+  "Connecting to %1": "%1 से जुड़ रहा है",
+  "Opened %1": "%1 खुल गया",
+  "Could not connect to %1.": "%1 से जुड़ नहीं सका।",
+  "adb is not installed.": "adb इंस्टॉल नहीं है।",
+  "scrcpy is not installed.": "scrcpy इंस्टॉल नहीं है।",
+  "Could not start scrcpy.": "scrcpy शुरू नहीं हो सका।",
+  "Could not read adb services.": "adb सेवाएँ पढ़ी नहीं जा सकीं।",
+  "Scan again": "फिर से खोजें",
+  "Open": "खोलें",
+  "Help": "मदद",
+  "Shortcuts": "शॉर्टकट",
+  "Show or hide this help": "यह मदद दिखाएँ या छिपाएँ",
+  "Quit": "बाहर निकलें",
+  "Open the selected phone": "चुना हुआ फ़ोन खोलें",
+  "Select the previous phone": "पिछला फ़ोन चुनें",
+  "Select the next phone": "अगला फ़ोन चुनें",
+  "Open a numbered phone": "क्रमांक वाला फ़ोन खोलें",
+  "%n phones": {
+    "one": "%n फ़ोन",
+    "other": "%n फ़ोन"
+  }
+}

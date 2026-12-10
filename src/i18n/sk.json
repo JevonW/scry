@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Bezdrôtové ladenie",
+  "Looking for phones…": "Hľadajú sa telefóny…",
+  "No wireless debugging phones found.": "Nenašli sa žiadne telefóny s bezdrôtovým ladením.",
+  "Turn on wireless debugging, then scan again.": "Zapni bezdrôtové ladenie a hľadaj znova.",
+  "Choose a phone": "Vyber telefón",
+  "Connecting to %1": "Pripája sa k %1",
+  "Opened %1": "%1 otvorený",
+  "Could not connect to %1.": "Nepodarilo sa pripojiť k %1.",
+  "adb is not installed.": "adb nie je nainštalovaný.",
+  "scrcpy is not installed.": "scrcpy nie je nainštalovaný.",
+  "Could not start scrcpy.": "scrcpy sa nepodarilo spustiť.",
+  "Could not read adb services.": "Služby adb sa nepodarilo prečítať.",
+  "Scan again": "Hľadať znova",
+  "Open": "Otvoriť",
+  "Help": "Pomocník",
+  "Shortcuts": "Skratky",
+  "Show or hide this help": "Zobraziť alebo skryť tohto pomocníka",
+  "Quit": "Ukončiť",
+  "Open the selected phone": "Otvoriť vybratý telefón",
+  "Select the previous phone": "Vybrať predchádzajúci telefón",
+  "Select the next phone": "Vybrať ďalší telefón",
+  "Open a numbered phone": "Otvoriť číslovaný telefón",
+  "%n phones": {
+    "one": "%n telefón",
+    "few": "%n telefóny",
+    "other": "%n telefónov"
+  }
+}

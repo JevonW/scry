@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "اشکال‌زدایی بی‌سیم",
+  "Looking for phones…": "در حال جستجوی گوشی‌ها…",
+  "No wireless debugging phones found.": "گوشی‌ای با اشکال‌زدایی بی‌سیم پیدا نشد.",
+  "Turn on wireless debugging, then scan again.": "اشکال‌زدایی بی‌سیم را روشن کنید و دوباره جستجو کنید.",
+  "Choose a phone": "یک گوشی انتخاب کنید",
+  "Connecting to %1": "در حال اتصال به %1",
+  "Opened %1": "%1 باز شد",
+  "Could not connect to %1.": "اتصال به %1 ممکن نشد.",
+  "adb is not installed.": "adb نصب نشده است.",
+  "scrcpy is not installed.": "scrcpy نصب نشده است.",
+  "Could not start scrcpy.": "scrcpy اجرا نشد.",
+  "Could not read adb services.": "خدمات adb خوانده نشد.",
+  "Scan again": "جستجوی دوباره",
+  "Open": "باز کردن",
+  "Help": "راهنما",
+  "Shortcuts": "میانبرها",
+  "Show or hide this help": "نمایش یا پنهان کردن این راهنما",
+  "Quit": "خروج",
+  "Open the selected phone": "باز کردن گوشی انتخاب‌شده",
+  "Select the previous phone": "انتخاب گوشی قبلی",
+  "Select the next phone": "انتخاب گوشی بعدی",
+  "Open a numbered phone": "باز کردن یک گوشی شماره‌دار",
+  "%n phones": {
+    "one": "%n گوشی",
+    "other": "%n گوشی"
+  }
+}

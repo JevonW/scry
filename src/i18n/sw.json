@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "Utatuzi usiotumia waya",
+  "Looking for phones…": "Inatafuta simu…",
+  "No wireless debugging phones found.": "Hakuna simu za utatuzi usiotumia waya zilizopatikana.",
+  "Turn on wireless debugging, then scan again.": "Washa utatuzi usiotumia waya, kisha tafuta tena.",
+  "Choose a phone": "Chagua simu",
+  "Connecting to %1": "Inaunganisha na %1",
+  "Opened %1": "%1 imefunguliwa",
+  "Could not connect to %1.": "Imeshindwa kuunganisha na %1.",
+  "adb is not installed.": "adb haijasakinishwa.",
+  "scrcpy is not installed.": "scrcpy haijasakinishwa.",
+  "Could not start scrcpy.": "Imeshindwa kuanzisha scrcpy.",
+  "Could not read adb services.": "Imeshindwa kusoma huduma za adb.",
+  "Scan again": "Tafuta tena",
+  "Open": "Fungua",
+  "Help": "Msaada",
+  "Shortcuts": "Njia za mkato",
+  "Show or hide this help": "Onyesha au ficha msaada huu",
+  "Quit": "Funga",
+  "Open the selected phone": "Fungua simu iliyochaguliwa",
+  "Select the previous phone": "Chagua simu iliyotangulia",
+  "Select the next phone": "Chagua simu inayofuata",
+  "Open a numbered phone": "Fungua simu yenye nambari",
+  "%n phones": {
+    "one": "simu %n",
+    "other": "simu %n"
+  }
+}

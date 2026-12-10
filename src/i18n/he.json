@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "ניפוי שגיאות אלחוטי",
+  "Looking for phones…": "מחפש טלפונים…",
+  "No wireless debugging phones found.": "לא נמצאו טלפונים עם ניפוי שגיאות אלחוטי.",
+  "Turn on wireless debugging, then scan again.": "הפעל ניפוי שגיאות אלחוטי ואז חפש שוב.",
+  "Choose a phone": "בחר טלפון",
+  "Connecting to %1": "מתחבר אל %1",
+  "Opened %1": "%1 נפתח",
+  "Could not connect to %1.": "לא ניתן להתחבר אל %1.",
+  "adb is not installed.": "adb אינו מותקן.",
+  "scrcpy is not installed.": "scrcpy אינו מותקן.",
+  "Could not start scrcpy.": "לא ניתן להפעיל את scrcpy.",
+  "Could not read adb services.": "לא ניתן לקרוא את שירותי adb.",
+  "Scan again": "חפש שוב",
+  "Open": "פתיחה",
+  "Help": "עזרה",
+  "Shortcuts": "קיצורי מקשים",
+  "Show or hide this help": "הצג או הסתר עזרה זו",
+  "Quit": "יציאה",
+  "Open the selected phone": "פתח את הטלפון שנבחר",
+  "Select the previous phone": "בחר את הטלפון הקודם",
+  "Select the next phone": "בחר את הטלפון הבא",
+  "Open a numbered phone": "פתח טלפון ממוספר",
+  "%n phones": {
+    "one": "טלפון %n",
+    "two": "%n טלפונים",
+    "other": "%n טלפונים"
+  }
+}

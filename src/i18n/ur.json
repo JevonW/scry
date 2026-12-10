@@ -1,0 +1,28 @@
+{
+  "Wireless debugging": "وائرلیس ڈیبگنگ",
+  "Looking for phones…": "فون تلاش ہو رہے ہیں…",
+  "No wireless debugging phones found.": "وائرلیس ڈیبگنگ والا کوئی فون نہیں ملا۔",
+  "Turn on wireless debugging, then scan again.": "وائرلیس ڈیبگنگ چلائیں اور دوبارہ تلاش کریں۔",
+  "Choose a phone": "ایک فون منتخب کریں",
+  "Connecting to %1": "%1 سے جڑ رہا ہے",
+  "Opened %1": "%1 کھل گیا",
+  "Could not connect to %1.": "%1 سے جڑ نہیں سکا۔",
+  "adb is not installed.": "adb نصب نہیں ہے۔",
+  "scrcpy is not installed.": "scrcpy نصب نہیں ہے۔",
+  "Could not start scrcpy.": "scrcpy شروع نہیں ہو سکا۔",
+  "Could not read adb services.": "adb خدمات پڑھی نہیں جا سکیں۔",
+  "Scan again": "دوبارہ تلاش کریں",
+  "Open": "کھولیں",
+  "Help": "مدد",
+  "Shortcuts": "شارٹ کٹس",
+  "Show or hide this help": "یہ مدد دکھائیں یا چھپائیں",
+  "Quit": "خارج ہوں",
+  "Open the selected phone": "منتخب فون کھولیں",
+  "Select the previous phone": "پچھلا فون منتخب کریں",
+  "Select the next phone": "اگلا فون منتخب کریں",
+  "Open a numbered phone": "نمبر والا فون کھولیں",
+  "%n phones": {
+    "one": "%n فون",
+    "other": "%n فون"
+  }
+}

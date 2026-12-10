@@ -1,0 +1,27 @@
+{
+  "Wireless debugging": "无线调试",
+  "Looking for phones…": "正在查找手机…",
+  "No wireless debugging phones found.": "没有找到开启无线调试的手机。",
+  "Turn on wireless debugging, then scan again.": "打开无线调试，然后重新查找。",
+  "Choose a phone": "选择一部手机",
+  "Connecting to %1": "正在连接 %1",
+  "Opened %1": "已打开 %1",
+  "Could not connect to %1.": "无法连接到 %1。",
+  "adb is not installed.": "未安装 adb。",
+  "scrcpy is not installed.": "未安装 scrcpy。",
+  "Could not start scrcpy.": "无法启动 scrcpy。",
+  "Could not read adb services.": "无法读取 adb 服务。",
+  "Scan again": "重新查找",
+  "Open": "打开",
+  "Help": "帮助",
+  "Shortcuts": "快捷键",
+  "Show or hide this help": "显示或隐藏此帮助",
+  "Quit": "退出",
+  "Open the selected phone": "打开所选手机",
+  "Select the previous phone": "选择上一部手机",
+  "Select the next phone": "选择下一部手机",
+  "Open a numbered phone": "按编号打开手机",
+  "%n phones": {
+    "other": "%n 部手机"
+  }
+}

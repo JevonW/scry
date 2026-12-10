@@ -1,0 +1,29 @@
+{
+  "Wireless debugging": "Belaidis derinimas",
+  "Looking for phones…": "Ieškoma telefonų…",
+  "No wireless debugging phones found.": "Nerasta telefonų su belaidžiu derinimu.",
+  "Turn on wireless debugging, then scan again.": "Įjunk belaidį derinimą ir ieškok dar kartą.",
+  "Choose a phone": "Pasirink telefoną",
+  "Connecting to %1": "Jungiamasi prie %1",
+  "Opened %1": "Atidaryta: %1",
+  "Could not connect to %1.": "Nepavyko prisijungti prie %1.",
+  "adb is not installed.": "adb neįdiegta.",
+  "scrcpy is not installed.": "scrcpy neįdiegta.",
+  "Could not start scrcpy.": "Nepavyko paleisti scrcpy.",
+  "Could not read adb services.": "Nepavyko perskaityti adb tarnybų.",
+  "Scan again": "Ieškoti dar kartą",
+  "Open": "Atidaryti",
+  "Help": "Žinynas",
+  "Shortcuts": "Spartieji klavišai",
+  "Show or hide this help": "Rodyti arba slėpti šį žinyną",
+  "Quit": "Išeiti",
+  "Open the selected phone": "Atidaryti pasirinktą telefoną",
+  "Select the previous phone": "Pasirinkti ankstesnį telefoną",
+  "Select the next phone": "Pasirinkti kitą telefoną",
+  "Open a numbered phone": "Atidaryti sunumeruotą telefoną",
+  "%n phones": {
+    "one": "%n telefonas",
+    "few": "%n telefonai",
+    "other": "%n telefonų"
+  }
+}
